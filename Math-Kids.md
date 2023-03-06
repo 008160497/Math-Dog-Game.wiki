@@ -9,18 +9,18 @@ To help kids to understand better different math concepts, teachers have created
 Android, iOS.
 
 ### Features:
-A fun and educational app for learning mathematics.
-Full-featured experience with tons of content.
-Learn subtract
-Earn fun rewards for completing challenges.
-Change the difficulty for your older children.
-Localized audio.
+* A fun and educational app for learning mathematics.
+* Full-featured experience with tons of content.
+* Learn subtract
+* Earn fun rewards for completing challenges.
+* Change the difficulty for your older children.
+* Localized audio.
 
 ## More information:
 
-### Source code: 
+### Source code: https://github.com/008160497/Math-Dog-Game.git
 
-### Author: 
+### Author: Pragathi M
 
 ## Software used:
 
@@ -78,6 +78,7 @@ Extend.
 ### Initial Screen:
 
 Lucas & Friends
+![Intial screen](Name	Size	Date Attached	Comments Harish Screen.jpeg	)
 
 ### Second Screen:
 
