@@ -9,8 +9,12 @@ To help kids to understand better different math concepts, teachers have created
 Android, iOS.
 
 ### Features:
-
- 
+A fun and educational app for learning mathematics.
+Full-featured experience with tons of content.
+Learn subtract
+Earn fun rewards for completing challenges.
+Change the difficulty for your older children.
+Localized audio.
 
 ## More information:
 
@@ -74,16 +78,12 @@ Extend.
 ### Initial Screen:
 
 Lucas & Friends
-Image
-
-
 
 ### Second Screen:
 
-     Home screen
-
-            Image
-
+Home screen
+    
+ Image
 
 ### Third Screen:
 
@@ -104,7 +104,6 @@ Image
 Click on the Subtracting Quiz button. Then it moves into the screen where you can play the game
 
 Image
-
 
 
 ### Sixth Screen:
@@ -192,8 +191,6 @@ Android, iOS.
 ### Author: 
 
 ## Technical Requirements:
-
- 
 
 Software engineering tools: Azure DevOps.(Boards, Pipeline, Repos, Test Plans, and Artifacts)
 
