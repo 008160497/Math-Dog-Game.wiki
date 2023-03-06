@@ -18,7 +18,7 @@ Android, iOS.
 
 ## More information:
 
-### Source code: https://github.com/008160497/Math-Dog-Game.git
+### Source code:[SE Team2](https://github.com/CSUSB-Team2/Math-Dog-Game)
 
 ### Author: Pragathi M
 
@@ -71,7 +71,7 @@ Extend
 
 Lucas & Friends
 
-![Initial screen](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harish Screen.jpeg)
+
 ### Second Screen:
 
 Home screen
