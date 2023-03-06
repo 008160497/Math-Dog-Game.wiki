@@ -70,44 +70,37 @@ Extend
 ### Initial Screen:
 
 Lucas & Friends
-
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Intial%20Screen.jpeg)
 
 ### Second Screen:
 
 Home screen
   
-![Home Screen](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harish Scrren.jpeg)
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Home%20screen.jpeg)
 ### Third Screen:
 
 Click on the Subtracting Puzzle button. Then it moves into the screen where you can play the game.
 
- ![Subtracting Puzzle](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harshita_SubPuzzle .png)
-
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Subtracting%20Puzzle.png)
 ### Fourth Screen:                                                                  
 
 Click on the Subtracting Fun button. Then it moves into the screen where you can play the game.
-![Subtracting Fun](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Subtracting Fun.jpeg)
-
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Subtracting%20Fun.jpeg)
 ###Fifth screen:
 
-Click on the Subtracting Quiz button. Then it moves into the screen where you can play the game
-
-![Subtracting Quiz](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Subtracting Quiz.jpeg)
-
+Click on the Subtracting Quiz button. Then it moves into the screen where you can play the game.
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Subtracting%20Quiz.jpeg)
 
 ### Sixth Screen:
 
 Click on the Subtraction Practice button which pops out the difficulty levels the player can choose. Then it moves into the screen where you can play the game.
 
-![Subtraction Practice](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Divya Screen.jpeg)    
-
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Subtraction%20Practice.jpeg)
 ### Seventh screen:
 
 This is the screen where you can play the game with the beginner level.
 
-![Subtraction Practice Beginner](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Divya Screen Beginner.jpeg)
-
-`` 
+![](https://github.com/008160497/Math-Dog-Game/blob/008160497-patch-1/wiki_images/Subtraction%20practice_Beginner.jpeg)
 ### Eighth screen:
 
 This is the screen where you can play the game with the Intermediate level.
