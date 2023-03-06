@@ -35,14 +35,12 @@ Android, iOS.
 ## Features:
 
 Cross-platform Build Support.
-
 Large Asset Store. 
-
 Rendering Pipeline Options.
 
 ## More information:
 
-### Source code: [Unity](https://unity.com/download)
+### Source code:https://unity.com/download
 ### Author: Pragathi M
 
  
@@ -56,22 +54,18 @@ Android, iOS.
 
 ### Features:
 
-Develop.
-
-Debug. 
-
-Test. 
-
-Collaborate.
-
-Extend. 
+Develop
+Debug
+Test 
+Collaborate
+Extend
 
 ## More information:
 
-### Source code: [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio)
+### Source code:https://visualstudio.microsoft.com/thank-you-downloading-visual-studio
 ### Author: Pragathi M
 
-## Math Kids App:
+## Math Kids App Screens:
 
 ### Initial Screen:
 
