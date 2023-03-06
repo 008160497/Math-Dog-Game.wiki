@@ -42,9 +42,8 @@ Rendering Pipeline Options.
 
 ## More information:
 
-### Source code: 
-
-### Author: 
+### Source code: [Unity](https://unity.com/download)
+### Author: Pragathi M
 
  
 ## Visual Studio:
@@ -69,16 +68,16 @@ Extend.
 
 ## More information:
 
-### Source code: 
-
-### Author: 
+### Source code: [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio)
+### Author: Pragathi M
 
 ## Math Kids App:
 
 ### Initial Screen:
 
 Lucas & Friends
-![Intial screen](Name	Size	Date Attached	Comments Harish Screen.jpeg	)
+
+Image
 
 ### Second Screen:
 
