@@ -71,49 +71,43 @@ Extend
 
 Lucas & Friends
 
-Image
-
+![Initial screen](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harish Screen.jpeg)
 ### Second Screen:
 
 Home screen
-    
- Image
-
+  
+![Home Screen](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harish Scrren.jpeg)
 ### Third Screen:
 
 Click on the Subtracting Puzzle button. Then it moves into the screen where you can play the game.
 
- Image
+ ![Subtracting Puzzle](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Harshita_SubPuzzle .png)
 
 ### Fourth Screen:                                                                  
 
 Click on the Subtracting Fun button. Then it moves into the screen where you can play the game.
+![Subtracting Fun](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Subtracting Fun.jpeg)
 
-
-Image
-
-
-### Fifth Screen:
+###Fifth screen:
 
 Click on the Subtracting Quiz button. Then it moves into the screen where you can play the game
 
-Image
+![Subtracting Quiz](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Subtracting Quiz.jpeg)
 
 
 ### Sixth Screen:
 
 Click on the Subtraction Practice button which pops out the difficulty levels the player can choose. Then it moves into the screen where you can play the game.
 
-Image      
+![Subtraction Practice](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Divya Screen.jpeg)    
 
 ### Seventh screen:
 
 This is the screen where you can play the game with the beginner level.
 
-Image
+![Subtraction Practice Beginner](C:\Users\008160497\OneDrive - California State University San Bernardino\Desktop\Project\Divya Screen Beginner.jpeg)
 
- 
-
+`` 
 ### Eighth screen:
 
 This is the screen where you can play the game with the Intermediate level.
